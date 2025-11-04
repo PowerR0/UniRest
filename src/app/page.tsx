@@ -22,7 +22,7 @@ export default function Home() {
       <header className="sticky top-0 z-10 flex h-[60px] items-center justify-center gap-4 border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 px-4">
         <div className="flex items-center gap-2">
             <Moon className="h-6 w-6 text-primary" />
-            <h1 className="text-2xl font-bold tracking-tighter font-headline">Lullaby Insights</h1>
+            <h1 className="text-2xl font-bold tracking-tighter font-headline">UniRest</h1>
         </div>
       </header>
       <main className="flex flex-1 flex-col gap-4 p-4 md:gap-8 md:p-6">

@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'Lullaby Insights',
+  title: 'UniRest',
   description: 'A serene sleep helper app to improve your sleep habits.',
 };
 
